@@ -1,0 +1,13 @@
+{
+  "open_after": 2,
+  "recover_after": 2,
+  "phases": [
+    {"mode": "healthy", "ticks": 2},
+    {"mode": "broken_order", "ticks": 2},
+    {"mode": "healthy", "ticks": 1},
+    {"mode": "no_sample", "ticks": 1},
+    {"mode": "healthy", "ticks": 2},
+    {"mode": "unready", "ticks": 2},
+    {"mode": "healthy", "ticks": 2}
+  ]
+}
